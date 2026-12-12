@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshCount</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main>
+    <h1>FreshCount</h1>
+    <p class="subtitle">Track fresh food before its best-before date.</p>
+
+    <!-- Add an item -->
+    <form id="item-form" novalidate>
+      <input type="text" id="name" maxlength="60" placeholder="Product name">
+      <input type="number" id="quantity" min="1" step="1" placeholder="Qty">
+      <input type="number" id="price" min="0.01" step="0.01" placeholder="Price $">
+      <input type="date" id="bestBefore" aria-label="Best-before date">
+      <button type="submit">Add</button>
+    </form>
+    <p id="message" class="message" role="status"></p>
+
+    <!-- Items, most urgent first -->
+    <table id="item-table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Qty</th>
+          <th>Days left</th>
+          <th>Action</th>
+          <th>Price</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="empty" class="empty">
+      No items yet. <button type="button" id="sample-btn" class="link">Load sample data</button>
+    </p>
+
+    <!-- Totals -->
+    <div id="summary" class="summary">
+      <div><span id="sum-sold">$0.00</span>sold at markdown</div>
+      <div><span id="sum-donated">$0.00</span>donated</div>
+      <div><span id="sum-wasted">$0.00</span>wasted</div>
+      <div><span id="sum-rate">0%</span>waste rate</div>
+    </div>
+  </main>
+
+  
+  <script src="js/markdown.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

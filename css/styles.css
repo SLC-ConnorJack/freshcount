@@ -1,0 +1,144 @@
+/* FreshCount styles */
+
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  color: #222;
+  background: #fff;
+}
+
+main {
+  max-width: 760px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.subtitle {
+  margin: 4px 0 24px;
+  color: #666;
+}
+
+/* form */
+
+#item-form {
+  display: flex;
+  gap: 8px;
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  min-width: 0;
+}
+
+#name { flex: 2; }
+#quantity, #price { flex: 1; }
+
+input.invalid {
+  border-color: #c00;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #222;
+  border-radius: 4px;
+  background: #222;
+  color: #fff;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.message {
+  min-height: 1.2em;
+  margin: 8px 0 20px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.message.error {
+  color: #c00;
+}
+
+/* table */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px 6px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #888;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #aaa;
+  margin-right: 4px;
+}
+
+/* text colour */
+.fresh    { color: #2a7d2a; }
+.markdown { color: #b36b00; }
+.today    { color: #c00; font-weight: 600; }
+.pull     { color: #c00; font-weight: 600; }
+
+/* button outlines */
+td button {
+  padding: 3px 8px;
+  margin-left: 2px;
+  background: #fff;
+  color: #222;
+  border-color: #ccc;
+  font-size: 0.8rem;
+}
+
+td button:hover {
+  border-color: #222;
+}
+
+.empty {
+  color: #888;
+}
+
+button.link {
+  padding: 0;
+  border: none;
+  background: none;
+  color: #0060c0;
+  text-decoration: underline;
+  font-size: inherit;
+}
+
+/* summary */
+
+.summary {
+  display: flex;
+  gap: 32px;
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 2px solid #222;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.summary span {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #222;
+}
